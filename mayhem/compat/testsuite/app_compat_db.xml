@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<compatibility version="1" issue_count="2" iso_db_updated_at="2026-01-01 00:00:00Z">
+<app title_id="PCSE00001"><issue_id>12</issue_id><updated_at>1700000000</updated_at><labels><label>920344019</label></labels></app>
+<app title_id="PCSB00002"><issue_id>13</issue_id><updated_at>1700000001</updated_at><labels><label>1344750319</label></labels></app>
+<app title_id="BAD"><issue_id>14</issue_id></app>
+</compatibility>

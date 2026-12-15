@@ -1,0 +1,11 @@
+project: savantenvs/Vita3K
+target: trp
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/trp/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_trp
+    libfuzzer: true
+    timeout: 5

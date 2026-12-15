@@ -1,0 +1,11 @@
+project: savantenvs/Vita3K
+target: texture
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/texture/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_texture
+    libfuzzer: true
+    timeout: 5

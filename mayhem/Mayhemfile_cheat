@@ -1,0 +1,11 @@
+project: savantenvs/Vita3K
+target: cheat
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cheat/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_cheat
+    libfuzzer: true
+    timeout: 5

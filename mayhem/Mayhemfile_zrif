@@ -1,0 +1,11 @@
+project: savantenvs/Vita3K
+target: zrif
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/zrif/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_zrif
+    libfuzzer: true
+    timeout: 5

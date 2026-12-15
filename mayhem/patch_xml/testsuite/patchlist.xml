@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch><TitleID><ID>PCSA00000</ID><ID>PCSE00001</ID></TitleID>
+<Metadata Title="Game" Name="60 FPS" Author="me" Note="n" PatchVer="1.0" AppVer="01.00" AppElf="eboot.bin" NID="0x00000000">
+<PatchList>
+<Line Type="bytes" Address="0:0x100" Value="0x0120 0xBF00"/>
+<Line Type="bytes" Address="1:0x20" Value="t1_mov(0, 1)"/>
+<Line Type="float32" Address="0:0" Value="1.0"/>
+</PatchList></Metadata></Patch>

@@ -1,0 +1,4 @@
+[PCSA00000, eboot.bin]
+0:0x100 0x00BF
+[PCSA00001, eboot.bin]
+0:0x200 4 - vblank

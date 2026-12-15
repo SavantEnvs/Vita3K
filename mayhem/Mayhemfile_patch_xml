@@ -1,0 +1,11 @@
+project: savantenvs/Vita3K
+target: patch_xml
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/patch_xml/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_patch_xml
+    libfuzzer: true
+    timeout: 5

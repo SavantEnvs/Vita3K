@@ -1,0 +1,1 @@
+https://user:pass@example.com:8080/path/x.php?q=1&r=2#frag
